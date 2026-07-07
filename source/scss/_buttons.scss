@@ -1,0 +1,95 @@
+/* Button */
+.btn {
+  &:active,
+  &:focus {
+      box-shadow: none !important;
+  }
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-amber), var(--color-amber-dark));
+  color: var(--color-navy-deep);
+  border: none;
+  border-radius: 50px;
+  padding: 14px 36px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 14px rgba(232, 163, 61, 0.35);
+  transition: all 0.3s ease;
+  font-size: 14px;
+  font-family: "Oswald", sans-serif;
+  @include tablet {
+      font-size: 13px;
+  }
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(232, 163, 61, 0.6), 0 0 20px rgba(232, 163, 61, 0.4);
+  background: linear-gradient(135deg, var(--color-amber-dark), var(--color-amber));
+  color: var(--color-navy-deep);
+}
+
+.btn-primary:active,
+.btn-primary:focus {
+  background: linear-gradient(135deg, var(--color-amber-dark), var(--color-amber));
+  color: var(--color-navy-deep);
+}
+
+.btn-dark {
+  background: var(--color-navy);
+  color: var(--color-white);
+  border: none;
+  border-radius: 50px;
+  padding: 14px 36px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  font-family: "Oswald", sans-serif;
+  @include tablet {
+      font-size: 13px;
+  }
+}
+
+.btn-dark:hover {
+  background: var(--color-navy-light);
+  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
+.btn-white.btn-primary {
+  background: var(--color-white);
+  color: var(--color-amber);
+}
+
+.btn-white.btn-primary:hover {
+  background: var(--color-concrete);
+  color: var(--color-amber-dark);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--color-white);
+  color: var(--color-white);
+  border-radius: 50px;
+  padding: 12px 34px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-family: "Oswald", sans-serif;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: var(--color-white);
+  color: var(--color-navy-deep);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.general-btn {
+  margin-top: 50px;
+}

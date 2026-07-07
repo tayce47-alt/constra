@@ -1,0 +1,30 @@
+/* Animated Gradient Mesh for empty areas */
+.bg-fill-texture {
+  background: radial-gradient(at 0% 0%, rgba(79, 209, 197, 0.03) 0px, transparent 50%),
+              radial-gradient(at 100% 100%, rgba(232, 163, 61, 0.03) 0px, transparent 50%);
+}
+
+/* Blueprint Floating Grid for large sections */
+.section-blueprint {
+  background-image: 
+    linear-gradient(rgba(20, 38, 61, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 38, 61, 0.03) 1px, transparent 1px);
+  background-size: 100px 100px;
+  position: relative;
+}
+
+/* Moving Tech-Lines */
+.tech-line {
+  position: absolute;
+  background: linear-gradient(90deg, transparent, var(--color-cyan-glow), transparent);
+  height: 1px;
+  width: 200px;
+  opacity: 0.2;
+  animation: slideLine 8s infinite linear;
+}
+
+@keyframes slideLine {
+  0% { left: -200px; opacity: 0; }
+  50% { opacity: 0.3; }
+  100% { left: 100%; opacity: 0; }
+}
